@@ -1,0 +1,5 @@
+# who — Logged-in users, their tty, and login time, self-sourced from `who`.
+! who every 10s
+table .who
+source .who { in }
+grid .who -row 0 -col 0

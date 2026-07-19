@@ -1,0 +1,5 @@
+[package]
+name = "who"
+version = "0.1.0"
+license = "MIT"
+description = "Logged-in users, their tty, and login time"
